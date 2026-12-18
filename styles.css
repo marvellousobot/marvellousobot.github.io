@@ -233,3 +233,32 @@ body.home .back-top:hover{color:var(--cream)}
  body.home .idea-card>span{margin-bottom:22px}
  body.home .contact-actions{flex-direction:column;gap:14px;align-items:flex-start}
 }
+
+/* SafeBank selected resource-cover previews */
+.safebank-gallery-section{max-width:none;padding-left:max(5vw,calc((100vw - 1240px)/2 + 5vw));padding-right:max(5vw,calc((100vw - 1240px)/2 + 5vw));background:#eee8da}
+.safebank-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:36px}
+.resource-preview{grid-column:span 2;margin:0;min-width:0}
+.resource-preview:nth-child(4),.resource-preview:nth-child(5){grid-column:span 3}
+.resource-art{position:relative;aspect-ratio:1.42/1;overflow:hidden;padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;justify-content:center;gap:12px;box-shadow:0 12px 26px rgba(23,60,48,.09)}
+.resource-art strong{font-size:clamp(1.35rem,3vw,2.5rem);line-height:.96;letter-spacing:-.055em;max-width:90%}
+.resource-art>span{font-size:clamp(.65rem,1vw,.9rem);line-height:1.3;max-width:85%}
+.resource-art i{position:absolute;right:17px;bottom:13px;font-style:normal;font-size:.7rem;opacity:.65}
+.resource-kicker{font-size:.58rem!important;letter-spacing:.14em;font-weight:700}
+.preview-advocacy .resource-art{background:#eee3d2;color:#171717;border-bottom:12px solid #d34fb2}
+.preview-advocacy .resource-art strong{font-weight:500;font-family:'Playfair Display',serif}
+.preview-data .resource-art{background:#ef91a4;color:#fff9e8;text-align:center;align-items:center}
+.preview-data .resource-art strong{font-size:clamp(1.6rem,3.3vw,3rem);letter-spacing:.015em}
+.preview-sma .resource-art{background:#f8f8f6;color:#2168ad;border-right:12px solid #2168ad}
+.preview-sma .resource-art strong{font-size:clamp(2rem,4vw,3.7rem)}
+.preview-sma .resource-art b{font-size:1.8rem;letter-spacing:.2em;color:#d94f9b}
+.preview-101 .resource-art{background:#ffe2b1;color:#4d5144}
+.preview-101 .resource-art strong{font-size:clamp(2.2rem,4vw,4rem);color:#66988c}
+.preview-components .resource-art{background:#e8f3ef;color:#174a3b}
+.preview-components .resource-art strong{font-size:clamp(2rem,4vw,3.5rem)}
+.preview-components .resource-art b{position:absolute;right:25px;bottom:10px;font-size:4rem;color:#d98d82;opacity:.8}
+.resource-preview figcaption{padding:15px 2px 0;display:grid;gap:5px}
+.resource-preview figcaption strong{font-size:.94rem}
+.resource-preview figcaption span,.gallery-note{font-size:.82rem;color:var(--muted)}
+.gallery-note{margin-top:26px;font-style:italic}
+@media(max-width:760px){.safebank-gallery{grid-template-columns:1fr 1fr}.resource-preview,.resource-preview:nth-child(4),.resource-preview:nth-child(5){grid-column:span 1}.resource-art{aspect-ratio:1.15/1}}
+@media(max-width:480px){.safebank-gallery{grid-template-columns:1fr}.resource-art{aspect-ratio:1.5/1}}
